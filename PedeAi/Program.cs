@@ -1,43 +1,32 @@
-﻿// Exercício nº 1 — Fechamento de comanda
+﻿int xBurger1 = 1;
+int xBurger2 = 2;
+int xBurger3 = 3;
+int xBurger4 = 4;
+int xBurger5 = 5;
+int xBurger6 = 6;
+int xBurger7 = 7;
 
-// Um cliente do Pede Aí fez este pedido: 2x X-Burger a R$ 24,90 cada, 1x batata média a R$ 12,50, e 3x refri lata a R$ 6,00 cada. Ele é do programa fidelidade.
+decimal precoXBurger = 24.90m;
 
-// Regras do restaurante, nesta ordem:
+decimal subTotal1 = xBurger1 * precoXBurger;
+decimal subTotal2 = xBurger2 * precoXBurger;
+decimal subTotal3 = xBurger3 * precoXBurger;
+decimal subTotal4 = xBurger4 * precoXBurger;
+decimal subTotal5 = xBurger5 * precoXBurger;
+decimal subTotal6 = xBurger6 * precoXBurger;
+decimal subTotal7 = xBurger7 * precoXBurger;
 
-// Subtotal = soma de todos os itens (quantidade × preço).
-// Fidelidade: se o cliente é fidelidade e o subtotal é R$ 50,00 ou mais, aplica 10% de desconto sobre o subtotal.
-// Entrega: custa R$ 8,00, mas fica grátis se o valor após o desconto for R$ 60,00 ou mais.
-// Total final = valor após desconto + taxa de entrega (se houver).
+Console.WriteLine($"== PEDE AÍ - CUPOM ==");
+Console.WriteLine($"== TOTAL: R$ {subTotal7} ==");
+Console.WriteLine($"X-Burger 1 de 7 - acumulado: R$ {subTotal1}");
+Console.WriteLine($"X-Burger 2 de 7 - acumulado: R$ {subTotal2}");
+Console.WriteLine($"X-Burger 3 de 7 - acumulado: R$ {subTotal3}");
+Console.WriteLine($"X-Burger 4 de 7 - acumulado: R$ {subTotal4}");
+Console.WriteLine($"X-Burger 5 de 7 - acumulado: R$ {subTotal5}");
+Console.WriteLine($"X-Burger 6 de 7 - acumulado: R$ {subTotal6}");
+Console.WriteLine($"X-Burger 7 de 7 - acumulado: R$ {subTotal7}");
 
-
-int xBurger = 2;
-int batataMedia = 1;
-int refriLata = 3;
-
-decimal precoXBurger = 24.90m;          // dinheiro — sempre decimal, com sufixo m
-decimal precoBataMedia = 12.50m;
-decimal precoRefriLata = 6.0m;
-
-bool fidelidade = true;
-
-decimal subTotal = (xBurger * precoXBurger) + (batataMedia * precoBataMedia) + (refriLata * precoRefriLata);
-decimal desconto = 0;
-// 
-if (fidelidade && subTotal >= 50) {
-    desconto = subTotal * 0.10m;
-}
-
-decimal valorAposDesconto = subTotal - desconto; 
-decimal taxaDeEntrega = 8.00m;
-
-if (valorAposDesconto >= 60)
-{
-    taxaDeEntrega = 0;
-}
-
-decimal totalFinal = valorAposDesconto + taxaDeEntrega;
-
-Console.WriteLine($"Subtotal: R$ {subTotal:F2}");
-Console.WriteLine($"Desconto: R$ {desconto:F2}");
-Console.WriteLine($"Taxa de entrega: R$ {taxaDeEntrega:F2}");
-Console.WriteLine($"Total final: R$ {totalFinal:F2}");
+// Console.WriteLine($"Subtotal: R$ {subTotal:F2}");
+// Console.WriteLine($"Desconto: R$ {desconto:F2}");
+// Console.WriteLine($"Taxa de entrega: R$ {taxaDeEntrega:F2}");
+// Console.WriteLine($"Total final: R$ {totalFinal:F2}");
